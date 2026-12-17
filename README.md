@@ -1,26 +1,27 @@
-# 💫 About Me:
-I'm Mohammed Khadir Khadri JK, a computer science student in Bengaluru specializing in AI and machine learning. I build web applications and explore wireless communication, computer vision and race simulation.
+# Mohammed Khadir Khadri JK
 
-[Portfolio](https://portfolio-khadir.vercel.app/) · [V2X receiver benchmark](https://github.com/mohammedkhadirkhadrijk8-max/v2x-neural-rx) · [F1 Race Oracle](https://github.com/mohammedkhadirkhadrijk8-max/f1-race-oracle)
+**AI & machine learning student** · Presidency University · Bengaluru, India
 
+[Portfolio](https://portfolio-khadir.vercel.app/) · [Project index](https://github.com/mohammedkhadirkhadrijk8-max/MOHAMMED-KHADIR-KHADRI-JK) · [LinkedIn](https://linkedin.com/in/mohammed-khadir-khadri-jk) · [Email](mailto:khadirkhadrijk@gmail.com)
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/4ejBn5Adw) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/MohammedKhadirKhadriJK) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Khadir_xoxo) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/MohammedKhadirKhadriJK) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/MohammedKhadirKhadriJK) [![Quora](https://img.shields.io/badge/Quora-%23B92B27.svg?logo=Quora&logoColor=white)](https://quora.com/profile/mohammedkhadirkhadrijk) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/mohammedkhadirkhadrijk) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/MohammedKhadirKhadriJK) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mohammedkhadirkhadrijk8@gmail.com)
+[![Black and lime MK car with its engine exposed. Open the interactive wind tunnel.](midnight.png)](https://portfolio-khadir.vercel.app/)
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=mohammedkhadirkhadrijk8-max&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=mohammedkhadirkhadrijk8-max&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=mohammedkhadirkhadrijk8-max&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+I build simulations and machine learning experiments to understand how vehicles communicate, see and make decisions.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## What happens at 180 km/h?
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=mohammedkhadirkhadrijk8-max&limit=5&theme=dark&combine_all_yearly_contributions=true)
+In [V2X Neural RX](https://github.com/mohammedkhadirkhadrijk8-max/v2x-neural-rx), I compared three receivers on the same 92,160 simulated transmissions using NVIDIA Sionna and PyTorch. At 180 km/h, linear interpolation made fewer errors overall. But the neural receiver decoded **418 of the 480 blocks** that linear interpolation missed.
 
----
-[![](https://komarev.com/ghpvc/?username=mohammedkhadirkhadrijk8-max&icon=0&color=0)](https://visitcount.itsvg.in)
+That overlap led to my next question. Could a checksum trigger a second decoding pass before the vehicle needs to retransmit?
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[Inspect the results](https://github.com/mohammedkhadirkhadrijk8-max/v2x-neural-rx/blob/main/overlap.csv) · [Open the notebook](https://colab.research.google.com/github/mohammedkhadirkhadrijk8-max/v2x-neural-rx/blob/main/V2X_paired.ipynb) · [BUILDFEST 2026 showcase](https://learnixlabs.in/projects.html?project=1f3c269b-c4b5-497a-be9e-42d6887633ae)
+
+## More from the garage
+
+| Project | What you can try |
+| --- | --- |
+| [F1 Race Oracle](https://github.com/mohammedkhadirkhadrijk8-max/f1-race-oracle) | Change race conditions and compare simulated win probabilities. |
+| [ADAS Object Detection](https://github.com/mohammedkhadirkhadrijk8-max/ADAS-Object-Detection.-main) | Adjust the confidence threshold on a dashcam clip and inspect the detections. |
+| [Connected Fleet](https://github.com/mohammedkhadirkhadrijk8-max/Connected-Fleet-Telematics-Predictive-Maintenance-Platform) | Trace a simulated sensor reading from the vehicle to a dashboard alert. |
+
+I’m open to internships and collaborations in machine learning, computer vision and vehicle systems.
