@@ -1,46 +1,47 @@
-[![MK 2040 Engineering Garage — Midnight in the wind tunnel. Open my portfolio.](garage.gif)](https://portfolio-khadir.vercel.app/)
+[![V2X Neural RX — 6G and AI for wireless communications. A vehicle exchanges signals with a roadside antenna.](v2x-cover.png)](https://github.com/mohammedkhadirkhadrijk8-max/v2x-neural-rx)
 
 # Mohammed Khadir Khadri JK
 
-**AI & machine learning student** · Presidency University · Bengaluru, India
+**NVIDIA 6G Developer Program member** · B.Tech student at Presidency University Bangalore · Bengaluru, India
 
-I build simulations and machine learning experiments to understand how vehicles communicate, see and make decisions.
+I build wireless simulations and computer vision models for vehicles. My current research asks whether a neural receiver can recover data that a conventional receiver misses at highway speeds.
 
-[Portfolio](https://portfolio-khadir.vercel.app/) · [Project index](https://github.com/mohammedkhadirkhadrijk8-max/MOHAMMED-KHADIR-KHADRI-JK) · [LinkedIn](https://linkedin.com/in/mohammed-khadir-khadri-jk) · [Email](mailto:khadirkhadrijk@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/mohammed-khadir-khadri-jk-2a5156323/) · [Portfolio](https://portfolio-khadir.vercel.app/) · [Project index](https://github.com/mohammedkhadirkhadrijk8-max/MOHAMMED-KHADIR-KHADRI-JK) · [Email](mailto:khadirkhadrijk@gmail.com)
 
-## 01　/　Track data
+## [V2X Neural RX](https://github.com/mohammedkhadirkhadrijk8-max/v2x-neural-rx) · Independent research
 
-### What happens at 180 km/h?
+At **180 km/h and 10 dB Eb/N₀**, a neural retry recovered **389 of 467 missed blocks** in a simulated vehicle-to-infrastructure link. I built the receiver with NVIDIA Sionna PHY and PyTorch. When the first decode fails a CRC16 checksum, the neural receiver takes a second pass over the same signal.
 
-In [V2X Neural RX](https://github.com/mohammedkhadirkhadrijk8-max/v2x-neural-rx), I compared three receivers on the same 92,160 simulated transmissions using NVIDIA Sionna and PyTorch. At 180 km/h, linear interpolation made fewer errors overall. But the neural receiver decoded **418 of the 480 blocks** that linear interpolation missed.
+| Receiver | Errors in 30,720 blocks | Block error rate |
+| --- | ---: | ---: |
+| Conventional receiver with linear interpolation | 467 | 1.520% |
+| Same receiver with a neural retry | 78 | 0.254% |
 
-That overlap led to my next question. Could a checksum trigger a second decoding pass before the vehicle needs to retransmit?
+Only **1.52%** of blocks needed a retry at this setting. The next challenge is latency. A full retry took a median of **42.81 ms** on a Tesla T4, well above the 0.5 ms radio slot used as a reference.
 
-[Inspect the results](https://github.com/mohammedkhadirkhadrijk8-max/v2x-neural-rx/blob/main/overlap.csv) · [Open the notebook](https://colab.research.google.com/github/mohammedkhadirkhadrijk8-max/v2x-neural-rx/blob/main/V2X_paired.ipynb) · [BUILDFEST 2026 showcase](https://learnixlabs.in/projects.html?project=1f3c269b-c4b5-497a-be9e-42d6887633ae)
+[Read the v2 report](https://github.com/mohammedkhadirkhadrijk8-max/v2x-neural-rx/blob/main/v2/README.md) · [Run in Colab](https://colab.research.google.com/github/mohammedkhadirkhadrijk8-max/v2x-neural-rx/blob/main/v2/V2X_CRC.ipynb) · [Explore the data](https://github.com/mohammedkhadirkhadrijk8-max/v2x-neural-rx/blob/main/v2/trials.csv) · [NVIDIA Aerial Forum discussion](https://forums.developer.nvidia.com/t/sionna-phy-v2x-benchmark-at-180-km-h-would-a-crc-triggered-neural-retry-help/392642/2)
 
-### Where does VGG16 get confused?
+<details>
+<summary>How the earlier experiment led to the retry</summary>
 
-My CIFAR-10 classifier got **8,496 of 10,000 test images right** after five epochs on a Colab T4. Its most frequent mistake was calling a dog a cat. That happened for 228 of the 1,000 dog images.
+In the [first study](https://github.com/mohammedkhadirkhadrijk8-max/v2x-neural-rx/blob/main/V2X_paired.ipynb), the conventional receiver made fewer errors overall at 180 km/h, yet the neural receiver decoded 418 of the 480 blocks it missed. I used the transmitted bits to [measure that overlap](https://github.com/mohammedkhadirkhadrijk8-max/v2x-neural-rx/blob/main/overlap.csv). In v2, the checksum makes the retry decision without access to those bits. The two experiments used different payloads, model weights and trials.
 
-**84.96% test accuracy**　·　**0.852 macro F1**　·　[Confusion matrix](https://github.com/mohammedkhadirkhadrijk8-max/CIFAR-10-image-classification-using-transfer-learning./blob/main/confusion.csv)　·　[Training log](https://github.com/mohammedkhadirkhadrijk8-max/CIFAR-10-image-classification-using-transfer-learning./blob/main/training.csv)
+[BUILDFEST 2026 showcase](https://learnixlabs.in/projects.html?project=1f3c269b-c4b5-497a-be9e-42d6887633ae)
 
-## 02　/　Six projects to explore
+</details>
 
-| Project | What you can try |
+## More projects
+
+| Project | What you can explore |
 | --- | --- |
-| [V2X Neural RX](https://github.com/mohammedkhadirkhadrijk8-max/v2x-neural-rx) | Compare receiver errors across simulated vehicle speeds. |
 | [F1 Race Oracle](https://github.com/mohammedkhadirkhadrijk8-max/f1-race-oracle) | Change race conditions and compare simulated win probabilities. |
-| [CIFAR-10](https://github.com/mohammedkhadirkhadrijk8-max/CIFAR-10-image-classification-using-transfer-learning./blob/main/DEEP_L12.ipynb) | Follow the transfer learning experiment from preprocessing to evaluation. |
+| [CIFAR-10](https://github.com/mohammedkhadirkhadrijk8-max/CIFAR-10-image-classification-using-transfer-learning./blob/main/DEEP_L12.ipynb) | VGG16 reached **84.96%** test accuracy after five epochs. See which classes it confused in the [confusion matrix](https://github.com/mohammedkhadirkhadrijk8-max/CIFAR-10-image-classification-using-transfer-learning./blob/main/confusion.csv). |
 | [ADAS Object Detection](https://github.com/mohammedkhadirkhadrijk8-max/ADAS-Object-Detection.-main) | Adjust the confidence threshold on a dashcam clip and inspect the detections. |
 | [Connected Fleet](https://github.com/mohammedkhadirkhadrijk8-max/Connected-Fleet-Telematics-Predictive-Maintenance-Platform) | Trace a simulated sensor reading from the vehicle to a dashboard alert. |
 | [Midnight](https://github.com/mohammedkhadirkhadrijk8-max/portfolio-khadir) | [Open the wind tunnel](https://portfolio-khadir.vercel.app/) and explore my portfolio. |
 
-## 03　/　Tools and activity
+## Tools and collaboration
 
-![Python, PyTorch, OpenCV, TensorFlow, Sionna and JavaScript](tools.svg)
+**Wireless and machine learning** · Python, PyTorch, NVIDIA Sionna PHY, TensorFlow, OpenCV
 
-[![GitHub contributions from 14 December 2025 to 18 December 2026. Brighter lime means more contributions per day.](laps.svg)](https://github.com/mohammedkhadirkhadrijk8-max?tab=overview)
-
-I’m open to internships and collaborations in machine learning, computer vision and vehicle systems.
-
-[Get in touch](mailto:khadirkhadrijk@gmail.com)　·　[Browse all projects](https://github.com/mohammedkhadirkhadrijk8-max/MOHAMMED-KHADIR-KHADRI-JK)
+I’m open to internships and research collaborations in AI-RAN, low-latency inference, computer vision and vehicle systems. [Get in touch](mailto:khadirkhadrijk@gmail.com).
